@@ -51,7 +51,7 @@
       if (v != null) { el.title = v; el.setAttribute('aria-label', v); }
     });
     root.lang = T[lang].meta.lang;
-    document.title = T[lang].meta.title;
+    document.title = 'FAYROW';
     $$('.lang button').forEach((b) => b.classList.toggle('active', b.dataset.lang === lang));
     updateStatusText();
     placeLangPill();
